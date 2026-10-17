@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: ed5aa84704c7cd94988534b96f548b09
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tilePrefab: {fileID: 2059941197919679699, guid: 9589596d194a25f4baaf105b699f24a5, type: 3}
+  - gameHolder: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
