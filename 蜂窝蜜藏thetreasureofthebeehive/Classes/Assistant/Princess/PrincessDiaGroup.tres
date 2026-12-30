@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssistantDiagroup" format=3 uid="uid://jt08uuaxpr05"]
+
+[ext_resource type="Script" uid="uid://b3h12tm6spf5c" path="res://Classes/Assistant/Assistant_dia_res.gd" id="1_q3lqe"]
+[ext_resource type="Resource" uid="uid://cm8dalsy7h5at" path="res://Classes/Assistant/Princess/PrincessPics.tres" id="2_i2fce"]
+[ext_resource type="Script" uid="uid://bpowlopfn4f2e" path="res://Classes/Assistant/Assistant_diagroup_res.gd" id="2_lvfi4"]
+
+[resource]
+script = ExtResource("2_lvfi4")
+Pics = ExtResource("2_i2fce")
+NumDias = Array[ExtResource("1_q3lqe")]([null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null])
+metadata/_custom_type_script = "uid://bpowlopfn4f2e"

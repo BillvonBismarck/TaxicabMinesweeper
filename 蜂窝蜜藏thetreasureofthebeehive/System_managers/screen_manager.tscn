@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bhyivecofe00y"]
+
+[ext_resource type="Script" uid="uid://cftqb1iafjmyj" path="res://System_managers/screen_manager.gd" id="1_h5owa"]
+
+[node name="Screen manager" type="Node" unique_id=1952558962]
+script = ExtResource("1_h5owa")

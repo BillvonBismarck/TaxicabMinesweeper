@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://btp8od7qx5itj"]
+
+[ext_resource type="Script" uid="uid://gtk4ha4ppc4p" path="res://Rooms/room0ZERO/square_grid.gd" id="1_abpr5"]
+
+[node name="SquareGrid" type="Node2D" unique_id=1907622538]
+script = ExtResource("1_abpr5")
+
+[node name="Cells" type="Node2D" parent="." unique_id=1340377161]

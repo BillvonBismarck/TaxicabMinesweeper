@@ -1,0 +1,297 @@
+[gd_scene format=3 uid="uid://b2cgb53pb40fb"]
+
+[ext_resource type="FontFile" uid="uid://dpehn6jl05nqw" path="res://Assets/zpix像素字体.ttf" id="2_qj3sn"]
+
+[sub_resource type="GDScript" id="GDScript_21j0x"]
+script/source = "extends Node2D
+
+# 游戏配置
+const GRID_WIDTH = 10
+const GRID_HEIGHT = 10
+const TOTAL_MINES = 15
+const CELL_SIZE = 50.0 # 格子像素大小
+
+# 节点引用
+@onready var grid: Node2D = $Grid
+@onready var ui_layer: CanvasLayer = $UILayer
+@onready var top_bar: HBoxContainer = $UILayer/TopBar
+@onready var mine_count_label: Label = $UILayer/TopBar/MineCountLabel
+@onready var mode_toggle_button: TouchScreenButton = $UILayer/TopBar/ModeToggleButton
+@onready var mode_toggle_label: Label = $UILayer/TopBar/ModeToggleButton/ModeToggleLabel
+@onready var reset_button: TouchScreenButton = $UILayer/TopBar/ResetButton
+@onready var reset_label: Label = $UILayer/TopBar/ResetButton/ResetLabel
+@onready var timer_label: Label = $UILayer/TopBar/TimerLabel
+# 游戏状态
+var grid_array = []
+var first_click = true
+var game_over = false
+var flagged_count = 0
+var timer = 0
+var timer_running = false
+var is_flag_mode = false
+
+func _ready():
+	# 初始化网格位置（居中）
+	_center_grid()
+	
+	reset_game()
+
+# 将网格容器居中显示
+func _center_grid():
+	var viewport_size = get_viewport_rect().size
+	var grid_total_size = Vector2(GRID_WIDTH * CELL_SIZE, GRID_HEIGHT * CELL_SIZE)
+	# 注意：要给顶部UI留出空间，所以Y轴不一定要完全居中，可以稍微往下一点
+	grid.position = Vector2(
+		(viewport_size.x - grid_total_size.x) / 2,
+		(viewport_size.y - grid_total_size.y) / 2 + 50 # +50 是为了避开顶部栏
+	)
+
+func _toggle_mode():
+	if game_over:
+		return
+	is_flag_mode = !is_flag_mode
+	_update_mode_button_display()
+
+func _update_mode_button_display():
+	if is_flag_mode:
+		mode_toggle_label.text = \"🚩 标记\"
+		mode_toggle_button.modulate = Color(1, 0.8, 0.8)
+	else:
+		mode_toggle_label.text = \"🔍 翻开\"
+		mode_toggle_button.modulate = Color(0.8, 0.9, 1)
+
+func reset_game():
+	# 清空旧网格
+	for child in grid.get_children():
+		child.queue_free()
+	grid_array.clear()
+	
+	# 重置状态
+	first_click = true
+	game_over = false
+	flagged_count = 0
+	timer = 0
+	timer_running = false
+	is_flag_mode = false
+	
+	# 重置UI
+	mine_count_label.text = \"剩余地雷: \" + str(TOTAL_MINES)
+	timer_label.text = \"时间: 0\"
+	reset_label.text = \"笑\"
+	_update_mode_button_display()
+	
+	# 生成新网格
+	generate_grid()
+
+func generate_grid():
+	grid_array = []
+	var cell_scene = preload(\"res://Rooms/room0ZERO/cell.tscn\")
+	
+	for y in range(GRID_HEIGHT):
+		var row = []
+		for x in range(GRID_WIDTH):
+			var cell = cell_scene.instantiate()
+			cell.grid_position = Vector2(x, y)
+			# 手动设置位置（替代 GridContainer）
+			cell.position = Vector2(x * CELL_SIZE, y * CELL_SIZE)
+			# 连接信号
+			cell.connect(\"cell_clicked\", Callable(self, \"_on_cell_clicked\"))
+			cell.connect(\"cell_double_clicked\",Callable( self, \"_on_cell_double_clicked\"))
+			cell.connect(\"cell_long_pressed\", Callable(self, \"_on_cell_long_pressed\"))
+			
+			grid.add_child(cell)
+			row.append(cell)
+		grid_array.append(row)
+
+# 标记逻辑复用
+func _toggle_flag(cell):
+	if cell.state == cell.State.HIDDEN:
+		cell.state = cell.State.FLAGGED
+		flagged_count += 1
+	elif cell.state == cell.State.FLAGGED:
+		cell.state = cell.State.HIDDEN
+		flagged_count -= 1
+	else:
+		return
+	cell.update_display()
+	mine_count_label.text = \"剩余地雷: \" + str(TOTAL_MINES - flagged_count)
+
+func _on_cell_clicked(cell):
+	if game_over:
+		return
+	
+	if is_flag_mode:
+		_toggle_flag(cell)
+	else:
+		if cell.state == cell.State.HIDDEN:
+			if first_click:
+				first_click = false
+				place_mines(cell.grid_position)
+				timer_running = true
+			reveal_cell(cell)
+
+func _on_cell_double_clicked(cell):
+	if game_over:
+		return
+	_toggle_flag(cell)
+
+func _on_cell_long_pressed(cell):
+	if game_over:
+		return
+	_toggle_flag(cell)
+
+# ... (place_mines, calculate_adjacent_mines, reveal_cell, reveal_all_mines, check_victory 函数逻辑保持不变，直接复制之前的即可)
+
+func _process(delta):
+	if timer_running:
+		timer += delta
+		timer_label.text = \"时间: \" + str(int(timer))
+
+# --- 以下是复制过来的核心逻辑函数 ---
+func place_mines(start_position):
+	var mines_placed = 0
+	var rng = RandomNumberGenerator.new()
+	rng.randomize()
+	
+	while mines_placed < TOTAL_MINES:
+		var x = rng.randi_range(0, GRID_WIDTH - 1)
+		var y = rng.randi_range(0, GRID_HEIGHT - 1)
+		var cell = grid_array[y][x]
+		
+		if cell.grid_position != start_position and not cell.is_mine:
+			cell.is_mine = true
+			mines_placed += 1
+	
+	calculate_adjacent_mines()
+
+func calculate_adjacent_mines():
+	for y in range(GRID_HEIGHT):
+		for x in range(GRID_WIDTH):
+			var cell = grid_array[y][x]
+			if not cell.is_mine:
+				cell.adjacent_mines = get_adjacent_mine_count(x, y)
+
+func get_adjacent_mine_count(x, y):
+	var count = 0
+	for dy in [-1, 0, 1]:
+		for dx in [-1, 0, 1]:
+			if dx == 0 and dy == 0: continue
+			var nx = x + dx
+			var ny = y + dy
+			if nx >= 0 and nx < GRID_WIDTH and ny >= 0 and ny < GRID_HEIGHT:
+				if grid_array[ny][nx].is_mine:
+					count += 1
+	return count
+
+func reveal_cell(cell):
+	if cell.state != cell.State.HIDDEN:
+		return
+	
+	cell.state = cell.State.REVEALED
+	cell.update_display()
+	
+	if cell.is_mine:
+		game_over = true
+		timer_running = false
+		reset_label.text = \"哭\"
+		reveal_all_mines()
+		return
+	
+	if cell.adjacent_mines == 0:
+		var x = int(cell.grid_position.x)
+		var y = int(cell.grid_position.y)
+		for dy in [-1, 0, 1]:
+			for dx in [-1, 0, 1]:
+				if dx == 0 and dy == 0: continue
+				var nx = x + dx
+				var ny = y + dy
+				if nx >= 0 and nx < GRID_WIDTH and ny >= 0 and ny < GRID_HEIGHT:
+					reveal_cell(grid_array[ny][nx])
+	
+	check_victory()
+
+func reveal_all_mines():
+	for row in grid_array:
+		for cell in row:
+			if cell.is_mine:
+				cell.state = cell.State.REVEALED
+				cell.update_display()
+
+func check_victory():
+	var unrevealed_safe_count = 0
+	for row in grid_array:
+		for cell in row:
+			if not cell.is_mine and cell.state != cell.State.REVEALED:
+				unrevealed_safe_count += 1
+	if unrevealed_safe_count == 0:
+		game_over = true
+		timer_running = false
+		reset_label.text = \"赢\"
+		for row in grid_array:
+			for cell in row:
+				if cell.is_mine and cell.state == cell.State.HIDDEN:
+					cell.state = cell.State.FLAGGED
+					cell.update_display()
+"
+
+[sub_resource type="LabelSettings" id="LabelSettings_cqpl1"]
+font = ExtResource("2_qj3sn")
+font_size = 12
+outline_size = 1
+outline_color = Color(0, 0.5882353, 0.99215686, 1)
+shadow_color = Color(0, 0.3137255, 0.42745098, 1)
+shadow_offset = Vector2(0.5, 0.5)
+
+[sub_resource type="LabelSettings" id="LabelSettings_qj3sn"]
+font = ExtResource("2_qj3sn")
+font_size = 12
+outline_size = 1
+outline_color = Color(0, 0.5882353, 0.99215686, 1)
+shadow_color = Color(0, 0.3137255, 0.42745098, 1)
+shadow_offset = Vector2(0.5, 0.5)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kqvqt"]
+font = ExtResource("2_qj3sn")
+font_size = 12
+outline_size = 1
+outline_color = Color(0, 0.5882353, 0.99215686, 1)
+shadow_color = Color(0, 0.3137255, 0.42745098, 1)
+shadow_offset = Vector2(0.5, 0.5)
+
+[node name="Sandbox" type="Node2D" unique_id=1384840702]
+
+[node name="Mainboard" type="Node2D" parent="." unique_id=1487058835]
+script = SubResource("GDScript_21j0x")
+
+[node name="Grid" type="Node2D" parent="Mainboard" unique_id=1432397542]
+
+[node name="UILayer" type="CanvasLayer" parent="Mainboard" unique_id=1668611166]
+
+[node name="TopBar" type="HBoxContainer" parent="Mainboard/UILayer" unique_id=782142761]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MineCountLabel" type="Label" parent="Mainboard/UILayer/TopBar" unique_id=1739747484]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_cqpl1")
+
+[node name="ModeToggleButton" type="TouchScreenButton" parent="Mainboard/UILayer/TopBar" unique_id=816910274]
+
+[node name="ModeToggleLabel" type="Label" parent="Mainboard/UILayer/TopBar/ModeToggleButton" unique_id=1054445483]
+offset_right = 40.0
+offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_qj3sn")
+
+[node name="ResetButton" type="TouchScreenButton" parent="Mainboard/UILayer/TopBar" unique_id=1223125793]
+
+[node name="ResetLabel" type="Label" parent="Mainboard/UILayer/TopBar/ResetButton" unique_id=1520736446]
+offset_right = 40.0
+offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_qj3sn")
+
+[node name="TimerLabel" type="Label" parent="Mainboard/UILayer/TopBar" unique_id=1273468367]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_kqvqt")
+
+[connection signal="released" from="Mainboard/UILayer/TopBar/ModeToggleButton" to="Mainboard" method="_toggle_mode"]
+[connection signal="released" from="Mainboard/UILayer/TopBar/ResetButton" to="Mainboard" method="reset_game"]

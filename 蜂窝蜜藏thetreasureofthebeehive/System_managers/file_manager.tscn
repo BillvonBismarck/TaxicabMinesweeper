@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bw6apmk4rxdou"]
+
+[ext_resource type="Script" uid="uid://oy24mlbx1e50" path="res://System_managers/file_manager.gd" id="1_kqbw8"]
+
+[node name="File manager" type="Node"]
+script = ExtResource("1_kqbw8")

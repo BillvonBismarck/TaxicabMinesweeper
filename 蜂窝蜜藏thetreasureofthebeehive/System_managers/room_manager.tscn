@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d0uwulveu81ae"]
+
+[ext_resource type="Script" uid="uid://bx6d43fl06ipy" path="res://System_managers/room_manager.gd" id="1_s7kws"]
+
+[node name="Room manager" type="Node" unique_id=1555411592]
+script = ExtResource("1_s7kws")

@@ -1,0 +1,235 @@
+[gd_scene format=3 uid="uid://qkols1dree8"]
+
+[ext_resource type="Texture2D" uid="uid://d28csaml74s7e" path="res://Assets/Sprites/输赢素材.png" id="1_1yluv"]
+[ext_resource type="Script" uid="uid://b2r0078jgkehp" path="res://Classes/DirectionsDisplayer.gd" id="1_f4eus"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffkb8"]
+atlas = ExtResource("1_1yluv")
+region = Rect2(98, 103, 4, 4)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fi1tv"]
+load_path = "res://.godot/imported/主页素材.png-09ea3664d66ae51e4d54896611a9e87d.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0nrod"]
+atlas = SubResource("CompressedTexture2D_fi1tv")
+region = Rect2(115, 133, 4, 4)
+
+[node name="DirectionsDisplayer" type="Sprite2D" unique_id=1183401709]
+texture = SubResource("AtlasTexture_ffkb8")
+script = ExtResource("1_f4eus")
+
+[node name="-3" type="Node2D" parent="." unique_id=47090520]
+show_behind_parent = true
+position = Vector2(0, -15)
+
+[node name="-3" type="Sprite2D" parent="-3" unique_id=603000720]
+position = Vector2(-15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Sprite2D" parent="-3" unique_id=596443550]
+position = Vector2(-10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Sprite2D" parent="-3" unique_id=1732629196]
+position = Vector2(-5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Sprite2D" parent="-3" unique_id=444373224]
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Sprite2D" parent="-3" unique_id=522139436]
+position = Vector2(5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Sprite2D" parent="-3" unique_id=248920261]
+position = Vector2(10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Sprite2D" parent="-3" unique_id=240670890]
+position = Vector2(15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Node2D" parent="." unique_id=1028065253]
+show_behind_parent = true
+position = Vector2(0, -10)
+
+[node name="-3" type="Sprite2D" parent="-2" unique_id=1545422036]
+position = Vector2(-15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Sprite2D" parent="-2" unique_id=1407948105]
+position = Vector2(-10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Sprite2D" parent="-2" unique_id=324586537]
+position = Vector2(-5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Sprite2D" parent="-2" unique_id=2025320836]
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Sprite2D" parent="-2" unique_id=1703301049]
+position = Vector2(5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Sprite2D" parent="-2" unique_id=51269242]
+position = Vector2(10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Sprite2D" parent="-2" unique_id=1834110326]
+position = Vector2(15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Node2D" parent="." unique_id=1585685469]
+show_behind_parent = true
+position = Vector2(0, -5)
+
+[node name="-3" type="Sprite2D" parent="-1" unique_id=366058236]
+position = Vector2(-15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Sprite2D" parent="-1" unique_id=909802380]
+position = Vector2(-10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Sprite2D" parent="-1" unique_id=238034987]
+position = Vector2(-5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Sprite2D" parent="-1" unique_id=1089922272]
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Sprite2D" parent="-1" unique_id=1677008883]
+position = Vector2(5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Sprite2D" parent="-1" unique_id=1270310718]
+position = Vector2(10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Sprite2D" parent="-1" unique_id=2022908671]
+position = Vector2(15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Node2D" parent="." unique_id=573056898]
+show_behind_parent = true
+
+[node name="-3" type="Sprite2D" parent="0" unique_id=946166339]
+position = Vector2(-15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Sprite2D" parent="0" unique_id=1618474520]
+position = Vector2(-10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Sprite2D" parent="0" unique_id=1380318053]
+position = Vector2(-5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Sprite2D" parent="0" unique_id=1586429252]
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Sprite2D" parent="0" unique_id=755901858]
+position = Vector2(5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Sprite2D" parent="0" unique_id=1819959076]
+position = Vector2(10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Sprite2D" parent="0" unique_id=1523821268]
+position = Vector2(15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Node2D" parent="." unique_id=1206804959]
+show_behind_parent = true
+position = Vector2(0, 5)
+
+[node name="-3" type="Sprite2D" parent="1" unique_id=1331069206]
+position = Vector2(-15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Sprite2D" parent="1" unique_id=1720428709]
+position = Vector2(-10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Sprite2D" parent="1" unique_id=1264817676]
+position = Vector2(-5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Sprite2D" parent="1" unique_id=1261122591]
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Sprite2D" parent="1" unique_id=619621561]
+position = Vector2(5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Sprite2D" parent="1" unique_id=127316255]
+position = Vector2(10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Sprite2D" parent="1" unique_id=392156340]
+position = Vector2(15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Node2D" parent="." unique_id=1170890334]
+show_behind_parent = true
+position = Vector2(0, 10)
+
+[node name="-3" type="Sprite2D" parent="2" unique_id=2017089780]
+position = Vector2(-15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Sprite2D" parent="2" unique_id=195119749]
+position = Vector2(-10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Sprite2D" parent="2" unique_id=396123132]
+position = Vector2(-5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Sprite2D" parent="2" unique_id=1530174303]
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Sprite2D" parent="2" unique_id=1128676885]
+position = Vector2(5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Sprite2D" parent="2" unique_id=1045430849]
+position = Vector2(10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Sprite2D" parent="2" unique_id=21021618]
+position = Vector2(15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Node2D" parent="." unique_id=1451838053]
+show_behind_parent = true
+position = Vector2(0, 15)
+
+[node name="-3" type="Sprite2D" parent="3" unique_id=1685827253]
+position = Vector2(-15, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-2" type="Sprite2D" parent="3" unique_id=1223156140]
+position = Vector2(-10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="-1" type="Sprite2D" parent="3" unique_id=932199257]
+position = Vector2(-5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="0" type="Sprite2D" parent="3" unique_id=1782526351]
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="1" type="Sprite2D" parent="3" unique_id=1883052498]
+position = Vector2(5, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="2" type="Sprite2D" parent="3" unique_id=162243]
+position = Vector2(10, 0)
+texture = SubResource("AtlasTexture_0nrod")
+
+[node name="3" type="Sprite2D" parent="3" unique_id=885913017]
+position = Vector2(15, 0)
+texture = SubResource("AtlasTexture_0nrod")

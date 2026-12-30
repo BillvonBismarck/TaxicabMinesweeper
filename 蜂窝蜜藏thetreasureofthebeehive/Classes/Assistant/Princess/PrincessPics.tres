@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="AssistantPic" format=3 uid="uid://cm8dalsy7h5at"]
+
+[ext_resource type="Script" uid="uid://d2oh3j4isyfge" path="res://Classes/Assistant/Assistant_pic_res.gd" id="1_ia784"]
+[ext_resource type="Texture2D" uid="uid://hi4rkoke5xns" path="res://Assets/Sprites/公主2025/3.png" id="1_kj4wd"]
+[ext_resource type="Texture2D" uid="uid://d4jgchdfi6ucy" path="res://Assets/Sprites/公主2025/0.png" id="1_m1vhp"]
+[ext_resource type="Texture2D" uid="uid://cnsyj1fkmiwv5" path="res://Assets/Sprites/公主2025/1.png" id="2_rghur"]
+[ext_resource type="Texture2D" uid="uid://bksip7o6a81yc" path="res://Assets/Sprites/公主2025/4.png" id="4_ad2lk"]
+[ext_resource type="Texture2D" uid="uid://bc5laqi31ii4b" path="res://Assets/Sprites/公主2025/2.png" id="5_jqyjn"]
+
+[resource]
+script = ExtResource("1_ia784")
+happypic = ExtResource("1_kj4wd")
+sadpic = ExtResource("5_jqyjn")
+relevantpic = ExtResource("4_ad2lk")
+commonpic = ExtResource("1_m1vhp")
+confusedpic = ExtResource("2_rghur")
+metadata/_custom_type_script = "uid://d2oh3j4isyfge"

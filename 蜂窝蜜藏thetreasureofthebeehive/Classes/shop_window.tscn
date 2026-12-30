@@ -1,0 +1,244 @@
+[gd_scene format=3 uid="uid://brclmcu406x1a"]
+
+[ext_resource type="Script" uid="uid://dda7vexg1tp5j" path="res://Classes/shop_window.gd" id="1_ihjhd"]
+[ext_resource type="Texture2D" uid="uid://cmuvpaf0nqt6x" path="res://Assets/Sprites/窗口框.png" id="2_dy12l"]
+[ext_resource type="Texture2D" uid="uid://5tuatdeo6hac" path="res://Assets/Sprites/左侧栏素材.png" id="3_xqio3"]
+[ext_resource type="Texture2D" uid="uid://cpstdte4rjfqp" path="res://Assets/Sprites/玩法页素材.png" id="4_ffkb8"]
+[ext_resource type="Texture2D" uid="uid://384lf488l17c" path="res://Assets/Sprites/窗口素材.png" id="5_ffkb8"]
+[ext_resource type="FontFile" uid="uid://dpehn6jl05nqw" path="res://Assets/zpix像素字体.ttf" id="5_fi1tv"]
+[ext_resource type="PackedScene" uid="uid://qkols1dree8" path="res://Classes/DirectionsDisplayer.tscn" id="6_xqio3"]
+[ext_resource type="Texture2D" uid="uid://nybrre2yrlk2" path="res://Assets/Sprites/Cellsprite/扫雷素材 1.png" id="8_fi1tv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hsmg7"]
+atlas = ExtResource("2_dy12l")
+region = Rect2(399, 308, 436, 316)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tkh0e"]
+atlas = ExtResource("4_ffkb8")
+region = Rect2(272, 34, 48, 136)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0hy8"]
+atlas = ExtResource("3_xqio3")
+region = Rect2(16, 66, 102, 68)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xqio3"]
+line_spacing = 2.0
+font = ExtResource("5_fi1tv")
+font_size = 12
+font_color = Color(0, 0.080165476, 0.23662142, 0.49019608)
+outline_color = Color(0.26190934, 0.0002535528, 0.78528345, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fi1tv"]
+load_path = "res://.godot/imported/左侧栏素材.png-572288b5e200ce8fa09da75f4415988f.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0nrod"]
+atlas = SubResource("CompressedTexture2D_fi1tv")
+region = Rect2(22, 82, 40, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2xl88"]
+atlas = ExtResource("5_ffkb8")
+region = Rect2(109, 24, 40, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ktm4"]
+atlas = SubResource("CompressedTexture2D_fi1tv")
+region = Rect2(22, 82, 40, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j13xo"]
+atlas = ExtResource("4_ffkb8")
+region = Rect2(185, 0, 89, 136)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffkb8"]
+atlas = ExtResource("8_fi1tv")
+region = Rect2(73, 91, 33, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hsmg7"]
+load_path = "res://.godot/imported/扫雷素材 1.png-c051e394e0b4d50c6a82ba3eb5f116ec.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6hs81"]
+atlas = SubResource("CompressedTexture2D_hsmg7")
+region = Rect2(108, 90, 33, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_fi1tv"]
+font = ExtResource("5_fi1tv")
+font_size = 12
+font_color = Color(0, 0, 0, 1)
+outline_size = 4
+
+[sub_resource type="LabelSettings" id="LabelSettings_0nrod"]
+font = ExtResource("5_fi1tv")
+font_size = 12
+outline_size = 4
+outline_color = Color(0.26190934, 0.0002535528, 0.78528345, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dy12l"]
+line_spacing = 5.0
+font = ExtResource("5_fi1tv")
+font_size = 12
+outline_size = 4
+outline_color = Color(0, 0.627451, 0.78431374, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_2xl88"]
+font = ExtResource("5_fi1tv")
+font_size = 12
+outline_size = 4
+outline_color = Color(0.59607846, 0.85882354, 0, 1)
+
+[node name="Shop_window" type="Node2D" unique_id=788878702]
+script = ExtResource("1_ihjhd")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=324615590]
+offset_left = -76.0
+offset_top = -48.0
+offset_right = 241.0
+offset_bottom = 241.0
+color = Color(0.38431373, 0.52156866, 1, 0.09019608)
+
+[node name="安全区" type="Sprite2D" parent="." unique_id=469697430]
+self_modulate = Color(0, 0.39854774, 0.39854774, 0.3019608)
+position = Vector2(134.99998, 95.99999)
+scale = Vector2(0.4862386, 0.4873417)
+texture = SubResource("AtlasTexture_hsmg7")
+
+[node name="Board" type="Node2D" parent="." unique_id=273691627]
+position = Vector2(135, 96)
+
+[node name="Sprite2D4" type="Sprite2D" parent="Board" unique_id=1412219993]
+self_modulate = Color(0.5993347, 0.6360385, 0.640625, 1)
+position = Vector2(82, 0)
+texture = SubResource("AtlasTexture_tkh0e")
+
+[node name="Sprite2D" type="Sprite2D" parent="Board" unique_id=755853727]
+position = Vector2(-51, -34)
+texture = SubResource("AtlasTexture_x0hy8")
+
+[node name="选择一个解锁" type="Label" parent="Board/Sprite2D" unique_id=1118576595]
+offset_left = -47.0
+offset_top = -30.0
+offset_right = 31.0
+offset_bottom = -18.0
+text = "选择一个解锁"
+label_settings = SubResource("LabelSettings_xqio3")
+vertical_alignment = 1
+
+[node name="Optionleft" type="TouchScreenButton" parent="Board/Sprite2D" unique_id=639959856]
+position = Vector2(-42, -13)
+texture_normal = SubResource("AtlasTexture_0nrod")
+texture_pressed = SubResource("AtlasTexture_2xl88")
+
+[node name="Optionright" type="TouchScreenButton" parent="Board/Sprite2D" unique_id=1086615123]
+position = Vector2(2, -13)
+texture_normal = SubResource("AtlasTexture_6ktm4")
+texture_pressed = SubResource("AtlasTexture_2xl88")
+
+[node name="右解锁" parent="Board/Sprite2D" unique_id=436114890 instance=ExtResource("6_xqio3")]
+position = Vector2(22, 7)
+
+[node name="左解锁" parent="Board/Sprite2D" unique_id=1322372925 instance=ExtResource("6_xqio3")]
+position = Vector2(-22, 7)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Board" unique_id=1804108306]
+position = Vector2(-51, 34)
+texture = SubResource("AtlasTexture_x0hy8")
+
+[node name="当前技能范围" type="Label" parent="Board/Sprite2D2" unique_id=157269768]
+offset_left = -47.0
+offset_top = -30.0
+offset_right = 47.0
+offset_bottom = 30.0
+text = "当前技能范围
+         共有
+
+               格"
+label_settings = SubResource("LabelSettings_xqio3")
+
+[node name="范围" parent="Board/Sprite2D2" unique_id=738472565 instance=ExtResource("6_xqio3")]
+position = Vector2(-22, 7)
+
+[node name="总格子数" type="Label" parent="Board/Sprite2D2" unique_id=2107586579]
+offset_left = -3.0
+offset_top = -1.0
+offset_right = 46.0
+offset_bottom = 11.0
+text = "1"
+label_settings = SubResource("LabelSettings_xqio3")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sprite2D3" type="Sprite2D" parent="Board" unique_id=1042692978]
+position = Vector2(43, 0)
+texture = SubResource("AtlasTexture_j13xo")
+
+[node name="Exitbutton" type="TouchScreenButton" parent="Board/Sprite2D3" unique_id=314118207]
+self_modulate = Color(1.5468544, 0.17736638, 0.2845437, 1)
+position = Vector2(9.5, -67)
+texture_normal = SubResource("AtlasTexture_ffkb8")
+texture_pressed = SubResource("AtlasTexture_6hs81")
+
+[node name="NAME" type="Label" parent="Board/Sprite2D3/Exitbutton" unique_id=1339560199]
+offset_left = 3.0
+offset_top = 1.0
+offset_right = 22.5
+offset_bottom = 15.0
+text = " ->"
+label_settings = SubResource("LabelSettings_fi1tv")
+
+[node name="Textlabels" type="Node2D" parent="Board/Sprite2D3" unique_id=746814253]
+position = Vector2(-43, 0)
+
+[node name="NAME" type="Label" parent="Board/Sprite2D3/Textlabels" unique_id=1164160646]
+offset_left = 4.0
+offset_top = -66.0
+offset_right = 30.0
+offset_bottom = -54.0
+text = "标题"
+label_settings = SubResource("LabelSettings_0nrod")
+vertical_alignment = 1
+
+[node name="DESCRIPTION" type="Label" parent="Board/Sprite2D3/Textlabels" unique_id=1255941002]
+offset_left = 3.0
+offset_top = -49.0
+offset_right = 84.0
+text = "描述
+描述描述描述描述描述"
+label_settings = SubResource("LabelSettings_dy12l")
+autowrap_mode = 1
+
+[node name="DIRECTION1" type="Label" parent="Board/Sprite2D3/Textlabels" unique_id=1310085979]
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 67.0
+offset_bottom = 14.0
+text = "DIRECTION"
+label_settings = SubResource("LabelSettings_2xl88")
+vertical_alignment = 1
+
+[node name="DIRECTION2" type="Label" parent="Board/Sprite2D3/Textlabels" unique_id=931125311]
+offset_left = 4.0
+offset_top = 19.0
+offset_right = 67.0
+offset_bottom = 31.0
+text = "DIRECTION"
+label_settings = SubResource("LabelSettings_2xl88")
+vertical_alignment = 1
+
+[node name="DIRECTION3" type="Label" parent="Board/Sprite2D3/Textlabels" unique_id=835254020]
+offset_left = 4.0
+offset_top = 36.0
+offset_right = 67.0
+offset_bottom = 48.0
+text = "DIRECTION"
+label_settings = SubResource("LabelSettings_2xl88")
+vertical_alignment = 1
+
+[node name="DIRECTION4" type="Label" parent="Board/Sprite2D3/Textlabels" unique_id=483467944]
+offset_left = 4.0
+offset_top = 53.0
+offset_right = 67.0
+offset_bottom = 65.0
+text = "DIRECTION"
+label_settings = SubResource("LabelSettings_2xl88")
+vertical_alignment = 1
+
+[connection signal="released" from="Board/Sprite2D/Optionleft" to="." method="_on_optionleft_released"]
+[connection signal="released" from="Board/Sprite2D/Optionright" to="." method="_on_optionright_released"]
+[connection signal="released" from="Board/Sprite2D3/Exitbutton" to="." method="_on_exitbutton_released"]

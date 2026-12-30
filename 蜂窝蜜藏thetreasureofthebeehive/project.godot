@@ -1,0 +1,51 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="蜂窝蜜藏The Treasure of the Beehive"
+run/main_scene="uid://w85xmpwtoist"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+boot_splash/bg_color=Color(0.11885039, 0.122546606, 0.26218924, 1)
+config/icon="uid://5csh03b6nu0t"
+config/tags=PackedStringArray("导入素材工作室")
+
+[autoload]
+
+GlobalSignal="*res://System_managers/Global_Signal.gd"
+
+[display]
+
+window/size/viewport_width=384
+window/size/viewport_height=192
+window/stretch/mode="viewport"
+window/stretch/aspect="keep_height"
+
+[dotnet]
+
+project/assembly_name="移动端横板游戏模板柴"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GodotPrivacyPlugin/plugin.cfg")
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

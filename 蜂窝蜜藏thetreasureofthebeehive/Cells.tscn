@@ -1,0 +1,371 @@
+[gd_scene format=3 uid="uid://txklvpimqlw5"]
+
+[ext_resource type="PackedScene" uid="uid://dkjsdh4k56ra0" path="res://Rooms/room0ZERO/square_cell.tscn" id="1_ewimv"]
+
+[node name="Cells" type="Node2D" unique_id=235853012]
+position = Vector2(-80, -72)
+
+[node name="SquareCell" parent="." unique_id=1713831260 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 8)
+fired = true
+nummode = 2
+
+[node name="_Node2D_2" parent="." unique_id=1788467152 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 8)
+nummode = 2
+
+[node name="_Node2D_3" parent="." unique_id=1439372426 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 8)
+nummode = 2
+
+[node name="_Node2D_4" parent="." unique_id=364833853 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 8)
+nummode = 2
+
+[node name="_Node2D_5" parent="." unique_id=1763277284 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 8)
+nummode = 2
+
+[node name="_Node2D_6" parent="." unique_id=1765295732 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 8)
+nummode = 2
+
+[node name="_Node2D_7" parent="." unique_id=1249869298 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 8)
+nummode = 2
+
+[node name="_Node2D_8" parent="." unique_id=543357849 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 8)
+nummode = 2
+
+[node name="_Node2D_9" parent="." unique_id=2101910843 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 8)
+nummode = 2
+
+[node name="_Node2D_10" parent="." unique_id=1271726871 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 8)
+nummode = 2
+
+[node name="_Node2D_11" parent="." unique_id=872196024 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 24)
+nummode = 2
+
+[node name="_Node2D_12" parent="." unique_id=1807918012 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 24)
+nummode = 2
+
+[node name="_Node2D_13" parent="." unique_id=1724596244 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 24)
+nummode = 2
+
+[node name="_Node2D_14" parent="." unique_id=783372390 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 24)
+nummode = 2
+
+[node name="_Node2D_15" parent="." unique_id=929863751 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 24)
+nummode = 2
+
+[node name="_Node2D_16" parent="." unique_id=1544023561 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 24)
+nummode = 2
+
+[node name="_Node2D_17" parent="." unique_id=457857796 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 24)
+nummode = 2
+
+[node name="_Node2D_18" parent="." unique_id=596285853 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 24)
+nummode = 2
+
+[node name="_Node2D_19" parent="." unique_id=2092193138 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 24)
+nummode = 2
+
+[node name="_Node2D_20" parent="." unique_id=652959875 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 24)
+nummode = 2
+
+[node name="_Node2D_21" parent="." unique_id=195934357 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 40)
+nummode = 2
+
+[node name="_Node2D_22" parent="." unique_id=1230362597 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 40)
+nummode = 2
+
+[node name="_Node2D_23" parent="." unique_id=2035188643 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 40)
+fired = true
+nummode = 2
+
+[node name="_Node2D_24" parent="." unique_id=313643432 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 40)
+nummode = 2
+
+[node name="_Node2D_25" parent="." unique_id=276312589 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 40)
+fired = true
+nummode = 2
+
+[node name="_Node2D_26" parent="." unique_id=869509894 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 40)
+nummode = 2
+
+[node name="_Node2D_27" parent="." unique_id=105145057 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 40)
+nummode = 2
+
+[node name="_Node2D_28" parent="." unique_id=1008231825 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 40)
+nummode = 2
+
+[node name="_Node2D_29" parent="." unique_id=348239209 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 40)
+nummode = 2
+
+[node name="_Node2D_30" parent="." unique_id=451494169 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 40)
+nummode = 2
+
+[node name="_Node2D_31" parent="." unique_id=763969612 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 56)
+nummode = 2
+
+[node name="_Node2D_32" parent="." unique_id=118745006 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 56)
+nummode = 2
+
+[node name="_Node2D_33" parent="." unique_id=1531782883 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 56)
+fired = true
+nummode = 2
+
+[node name="_Node2D_34" parent="." unique_id=483345654 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 56)
+nummode = 2
+
+[node name="_Node2D_35" parent="." unique_id=1169342276 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 56)
+nummode = 2
+
+[node name="_Node2D_36" parent="." unique_id=1719841603 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 56)
+nummode = 2
+
+[node name="_Node2D_37" parent="." unique_id=2005627864 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 56)
+nummode = 2
+
+[node name="_Node2D_38" parent="." unique_id=1585436231 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 56)
+nummode = 2
+
+[node name="_Node2D_39" parent="." unique_id=1255371147 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 56)
+nummode = 2
+
+[node name="_Node2D_40" parent="." unique_id=867244352 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 56)
+nummode = 2
+
+[node name="_Node2D_41" parent="." unique_id=1144759239 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 72)
+nummode = 2
+
+[node name="_Node2D_42" parent="." unique_id=1080819812 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 72)
+nummode = 2
+
+[node name="_Node2D_43" parent="." unique_id=943949238 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 72)
+nummode = 2
+
+[node name="_Node2D_44" parent="." unique_id=642622144 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 72)
+nummode = 2
+
+[node name="_Node2D_45" parent="." unique_id=1696229554 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 72)
+nummode = 2
+
+[node name="_Node2D_46" parent="." unique_id=1493292055 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 72)
+nummode = 2
+
+[node name="_Node2D_47" parent="." unique_id=209315830 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 72)
+nummode = 2
+
+[node name="_Node2D_48" parent="." unique_id=830927330 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 72)
+nummode = 2
+
+[node name="_Node2D_49" parent="." unique_id=1081814168 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 72)
+nummode = 2
+
+[node name="_Node2D_50" parent="." unique_id=153322781 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 72)
+nummode = 2
+
+[node name="_Node2D_51" parent="." unique_id=150148122 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 88)
+fired = true
+nummode = 2
+
+[node name="_Node2D_52" parent="." unique_id=388691424 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 88)
+nummode = 2
+
+[node name="_Node2D_53" parent="." unique_id=2098882750 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 88)
+nummode = 2
+
+[node name="_Node2D_54" parent="." unique_id=460836467 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 88)
+nummode = 2
+
+[node name="_Node2D_55" parent="." unique_id=1876014591 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 88)
+nummode = 2
+
+[node name="_Node2D_56" parent="." unique_id=941762852 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 88)
+nummode = 2
+
+[node name="_Node2D_57" parent="." unique_id=1677086177 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 88)
+nummode = 2
+
+[node name="_Node2D_58" parent="." unique_id=1273711811 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 88)
+nummode = 2
+
+[node name="_Node2D_59" parent="." unique_id=19816578 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 88)
+nummode = 2
+
+[node name="_Node2D_60" parent="." unique_id=839657643 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 88)
+nummode = 2
+
+[node name="_Node2D_61" parent="." unique_id=1801744326 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 104)
+nummode = 2
+
+[node name="_Node2D_62" parent="." unique_id=1001092582 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 104)
+nummode = 2
+
+[node name="_Node2D_63" parent="." unique_id=2129291791 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 104)
+nummode = 2
+
+[node name="_Node2D_64" parent="." unique_id=24841783 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 104)
+nummode = 2
+
+[node name="_Node2D_65" parent="." unique_id=875044568 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 104)
+nummode = 2
+
+[node name="_Node2D_66" parent="." unique_id=564073989 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 104)
+nummode = 2
+
+[node name="_Node2D_67" parent="." unique_id=2115455381 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 104)
+nummode = 2
+
+[node name="_Node2D_68" parent="." unique_id=184734693 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 104)
+nummode = 2
+
+[node name="_Node2D_69" parent="." unique_id=872368769 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 104)
+nummode = 2
+
+[node name="_Node2D_70" parent="." unique_id=1067839625 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 104)
+nummode = 2
+
+[node name="_Node2D_71" parent="." unique_id=1616115895 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 120)
+nummode = 2
+
+[node name="_Node2D_72" parent="." unique_id=2043759576 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 120)
+nummode = 2
+
+[node name="_Node2D_73" parent="." unique_id=989751061 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 120)
+nummode = 2
+
+[node name="_Node2D_74" parent="." unique_id=2095970390 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 120)
+nummode = 2
+
+[node name="_Node2D_75" parent="." unique_id=223271841 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 120)
+nummode = 2
+
+[node name="_Node2D_76" parent="." unique_id=2137039315 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 120)
+nummode = 2
+
+[node name="_Node2D_77" parent="." unique_id=450500747 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 120)
+nummode = 2
+
+[node name="_Node2D_78" parent="." unique_id=1620120725 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 120)
+nummode = 2
+
+[node name="_Node2D_79" parent="." unique_id=256761701 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 120)
+nummode = 2
+
+[node name="_Node2D_80" parent="." unique_id=279603986 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 120)
+nummode = 2
+
+[node name="_Node2D_81" parent="." unique_id=272796653 instance=ExtResource("1_ewimv")]
+position = Vector2(8, 136)
+nummode = 2
+
+[node name="_Node2D_82" parent="." unique_id=1552158359 instance=ExtResource("1_ewimv")]
+position = Vector2(24, 136)
+nummode = 2
+
+[node name="_Node2D_83" parent="." unique_id=47066566 instance=ExtResource("1_ewimv")]
+position = Vector2(40, 136)
+nummode = 2
+
+[node name="_Node2D_84" parent="." unique_id=1756755561 instance=ExtResource("1_ewimv")]
+position = Vector2(56, 136)
+nummode = 2
+
+[node name="_Node2D_85" parent="." unique_id=635765228 instance=ExtResource("1_ewimv")]
+position = Vector2(72, 136)
+nummode = 2
+
+[node name="_Node2D_86" parent="." unique_id=219735845 instance=ExtResource("1_ewimv")]
+position = Vector2(88, 136)
+nummode = 2
+
+[node name="_Node2D_87" parent="." unique_id=34062222 instance=ExtResource("1_ewimv")]
+position = Vector2(104, 136)
+nummode = 2
+
+[node name="_Node2D_88" parent="." unique_id=626693231 instance=ExtResource("1_ewimv")]
+position = Vector2(120, 136)
+nummode = 2
+
+[node name="_Node2D_89" parent="." unique_id=290928289 instance=ExtResource("1_ewimv")]
+position = Vector2(136, 136)
+nummode = 2
+
+[node name="_Node2D_90" parent="." unique_id=1113868416 instance=ExtResource("1_ewimv")]
+position = Vector2(152, 136)
+nummode = 2

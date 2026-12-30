@@ -1,0 +1,221 @@
+[gd_scene format=3 uid="uid://w85xmpwtoist"]
+
+[ext_resource type="Script" uid="uid://qev6v7glp5ig" path="res://Rooms/room0ZERO/basic_room.gd" id="1_kf4cb"]
+[ext_resource type="Texture2D" uid="uid://bl682q181024s" path="res://Assets/Sprites/背景/背景-黑漆漆天树影.png" id="2_lhmhg"]
+[ext_resource type="PackedScene" uid="uid://btp8od7qx5itj" path="res://Rooms/room0ZERO/square_grid.tscn" id="2_vkgfl"]
+[ext_resource type="Texture2D" uid="uid://cpstdte4rjfqp" path="res://Assets/Sprites/玩法页素材.png" id="3_wrdpa"]
+[ext_resource type="Texture2D" uid="uid://5tuatdeo6hac" path="res://Assets/Sprites/左侧栏素材.png" id="4_gue8b"]
+[ext_resource type="Texture2D" uid="uid://bqpyhtfy23edm" path="res://Assets/Sprites/背景/背景竖-蓝草紫树.jpg" id="4_hp7lc"]
+[ext_resource type="PackedScene" uid="uid://txklvpimqlw5" path="res://Cells.tscn" id="5_kdu3q"]
+[ext_resource type="Texture2D" uid="uid://d4jgchdfi6ucy" path="res://Assets/Sprites/公主2025/0.png" id="6_a3htr"]
+[ext_resource type="Script" uid="uid://db4ckmjqfms5y" path="res://Rooms/room0ZERO/assitant.gd" id="6_cx532"]
+[ext_resource type="Texture2D" uid="uid://nybrre2yrlk2" path="res://Assets/Sprites/Cellsprite/扫雷素材 1.png" id="9_sinxy"]
+[ext_resource type="FontFile" uid="uid://dpehn6jl05nqw" path="res://Assets/zpix像素字体.ttf" id="10_5rqub"]
+[ext_resource type="PackedScene" uid="uid://brclmcu406x1a" path="res://Classes/shop_window.tscn" id="12_4t1at"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sinxy"]
+atlas = ExtResource("2_lhmhg")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp7lc"]
+atlas = ExtResource("3_wrdpa")
+region = Rect2(2, 2, 51, 25)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wrdpa"]
+atlas = ExtResource("3_wrdpa")
+region = Rect2(16, 2, 37, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhmhg"]
+atlas = ExtResource("3_wrdpa")
+region = Rect2(108, 2, 75, 39)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3htr"]
+atlas = ExtResource("3_wrdpa")
+region = Rect2(133, 154, 51, 25)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kdu3q"]
+atlas = ExtResource("3_wrdpa")
+region = Rect2(147, 162, 37, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2xqmk"]
+atlas = ExtResource("4_gue8b")
+region = Rect2(0, 144, 35, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cx532"]
+atlas = ExtResource("4_hp7lc")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5rqub"]
+atlas = ExtResource("3_wrdpa")
+region = Rect2(187, 0, 131, 170)
+
+[sub_resource type="LabelSettings" id="LabelSettings_2xqmk"]
+font = ExtResource("10_5rqub")
+font_size = 12
+outline_size = 4
+outline_color = Color(0.26190934, 0.0002535528, 0.78528345, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gue8b"]
+atlas = ExtResource("9_sinxy")
+region = Rect2(37, 55, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4t1at"]
+atlas = ExtResource("9_sinxy")
+region = Rect2(73, 55, 16, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gue8b"]
+font = ExtResource("10_5rqub")
+font_size = 12
+outline_size = 4
+outline_color = Color(0.26190934, 0.0002535528, 0.78528345, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4t1at"]
+font = ExtResource("10_5rqub")
+font_size = 12
+outline_size = 4
+outline_color = Color(0.26190934, 0.0002535528, 0.78528345, 1)
+
+[node name="Basic room" type="Node2D" unique_id=1277258776]
+script = ExtResource("1_kf4cb")
+
+[node name="Board" type="Node2D" parent="." unique_id=667915875]
+
+[node name="BackGroundSprite" type="Sprite2D" parent="Board" unique_id=858543476]
+visible = false
+position = Vector2(192.00002, 96.00001)
+scale = Vector2(0.25625, 0.17777777)
+texture = SubResource("AtlasTexture_sinxy")
+
+[node name="Timeframe" type="Sprite2D" parent="Board" unique_id=1442752462]
+position = Vector2(26.5, 13.5)
+texture = SubResource("AtlasTexture_hp7lc")
+
+[node name="玩法页素材" type="Sprite2D" parent="Board/Timeframe" unique_id=1442629143]
+position = Vector2(42, -4)
+texture = SubResource("AtlasTexture_wrdpa")
+
+[node name="Modeframe" type="Sprite2D" parent="Board/Timeframe" unique_id=1611401240]
+position = Vector2(200, 8)
+texture = SubResource("AtlasTexture_lhmhg")
+
+[node name="玩法页素材3" type="Sprite2D" parent="Board/Timeframe" unique_id=2018232845]
+position = Vector2(1, 164)
+texture = SubResource("AtlasTexture_a3htr")
+
+[node name="玩法页素材3" type="Sprite2D" parent="Board/Timeframe/玩法页素材3" unique_id=106725885]
+position = Vector2(42, 4)
+texture = SubResource("AtlasTexture_kdu3q")
+
+[node name="Sprite2D" type="Sprite2D" parent="Board/Timeframe" unique_id=62222997]
+position = Vector2(239.5, 162.5)
+texture = SubResource("AtlasTexture_2xqmk")
+offset = Vector2(-17.5, -8.5)
+
+[node name="SquareGrid" parent="Board" unique_id=1907622538 instance=ExtResource("2_vkgfl")]
+visible = false
+position = Vector2(125, 100)
+
+[node name="Cells2" parent="Board/SquareGrid" unique_id=235853012 instance=ExtResource("5_kdu3q")]
+visible = false
+
+[node name="Assitant" type="Node2D" parent="Board" unique_id=178295592]
+position = Vector2(266, 0)
+script = ExtResource("6_cx532")
+
+[node name="Background" type="Sprite2D" parent="Board/Assitant" unique_id=2037275949]
+position = Vector2(58.999992, 96)
+scale = Vector2(0.236, 0.17777778)
+texture = SubResource("AtlasTexture_cx532")
+
+[node name="Modemenu" type="Sprite2D" parent="Board/Assitant" unique_id=1619433904]
+visible = false
+position = Vector2(65.5, 85)
+texture = SubResource("AtlasTexture_5rqub")
+
+[node name="Modemenu" type="Sprite2D" parent="Board/Assitant/Modemenu" unique_id=623194418]
+position = Vector2(-0.5, 34)
+scale = Vector2(1.0229008, 1)
+texture = SubResource("AtlasTexture_5rqub")
+
+[node name="Sprite" type="Sprite2D" parent="Board/Assitant" unique_id=1849210093]
+position = Vector2(59, 124)
+texture = ExtResource("6_a3htr")
+
+[node name="Label" type="Label" parent="Board/Assitant" unique_id=466402154]
+offset_right = 40.0
+offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_2xqmk")
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="Board/Assitant" unique_id=353289281]
+position = Vector2(59, 124)
+
+[node name="SkillButton" type="TouchScreenButton" parent="Board/Assitant" unique_id=787768347]
+position = Vector2(-16, 176)
+texture_normal = SubResource("AtlasTexture_gue8b")
+texture_pressed = SubResource("AtlasTexture_4t1at")
+
+[node name="Label" type="Label" parent="Board/Assitant/SkillButton" unique_id=563156580]
+offset_top = 1.0
+offset_right = 16.0
+offset_bottom = 16.0
+label_settings = SubResource("LabelSettings_gue8b")
+horizontal_alignment = 1
+
+[node name="Texts" type="Node2D" parent="." unique_id=1659336464]
+
+[node name="Timeleft" type="Label" parent="Texts" unique_id=513665696]
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 184.0
+offset_bottom = 15.0
+label_settings = SubResource("LabelSettings_gue8b")
+vertical_alignment = 1
+
+[node name="ModeName" type="Label" parent="Texts" unique_id=2144857994]
+offset_left = 192.0
+offset_top = 4.0
+offset_right = 381.0
+offset_bottom = 16.0
+label_settings = SubResource("LabelSettings_gue8b")
+vertical_alignment = 1
+
+[node name="HardNum" type="Label" parent="Texts" unique_id=1145171789]
+offset_left = 250.0
+offset_top = 20.0
+offset_right = 267.0
+offset_bottom = 32.0
+label_settings = SubResource("LabelSettings_gue8b")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Score" type="Label" parent="Texts" unique_id=1594673912]
+offset_left = 5.0
+offset_top = 175.0
+offset_right = 266.0
+offset_bottom = 187.0
+label_settings = SubResource("LabelSettings_gue8b")
+vertical_alignment = 1
+
+[node name="Fireleft" type="Label" parent="Texts" unique_id=1937682943]
+offset_left = 4.0
+offset_top = 161.0
+offset_right = 265.0
+offset_bottom = 173.0
+label_settings = SubResource("LabelSettings_gue8b")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Dialogboard" type="Label" parent="Texts" unique_id=1262698342]
+offset_left = 271.0
+offset_top = 20.0
+offset_right = 380.0
+offset_bottom = 190.0
+label_settings = SubResource("LabelSettings_4t1at")
+autowrap_mode = 3
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1776010329]
+visible = false
+position = Vector2(192, 96)
+
+[node name="Shop_window" parent="." unique_id=788878702 instance=ExtResource("12_4t1at")]
+visible = false
+
+[connection signal="released" from="Board/Assitant/SkillButton" to="Board/Assitant" method="_on_skill_button_released"]

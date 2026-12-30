@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://dkjsdh4k56ra0"]
+
+[ext_resource type="Script" uid="uid://damsxg76vmdqg" path="res://Rooms/room0ZERO/cell.gd" id="1_hh82x"]
+[ext_resource type="Texture2D" uid="uid://lbbqs7sv1eey" path="res://Assets/Sprites/Cellsprite/地块素材.png" id="2_nhxy6"]
+[ext_resource type="FontFile" uid="uid://dpehn6jl05nqw" path="res://Assets/zpix像素字体.ttf" id="3_mwfap"]
+[ext_resource type="Texture2D" uid="uid://dvw28ve737ehc" path="res://Assets/Sprites/Cellsprite/方框.png" id="4_nhxy6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2yf8"]
+atlas = ExtResource("2_nhxy6")
+region = Rect2(20, 38, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rvu38"]
+atlas = ExtResource("2_nhxy6")
+region = Rect2(2, 2, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_rvu38"]
+load_path = "res://.godot/imported/地块素材.png-3f18a0c49bae8fa2476877844c684496.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_814gp"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(2, 20, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dj35l"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(20, 2, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xpaw"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(20, 20, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hdcij"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(38, 2, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcbdh"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(38, 20, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sf11f"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(56, 2, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3r0lh"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(56, 20, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gx6t5"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(56, 38, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q1i33"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(56, 56, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nhxy6"]
+atlas = SubResource("CompressedTexture2D_rvu38")
+region = Rect2(20, 38, 16, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_q1i33"]
+font = ExtResource("3_mwfap")
+font_size = 12
+outline_size = 1
+outline_color = Color(0, 0.5882353, 0.99215686, 1)
+shadow_color = Color(0, 0.3137255, 0.42745098, 1)
+shadow_offset = Vector2(0.5, 0.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0mpo"]
+atlas = ExtResource("2_nhxy6")
+region = Rect2(2, 56, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3hm6"]
+atlas = ExtResource("2_nhxy6")
+region = Rect2(20, 56, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_q2yf8"]
+load_path = "res://.godot/imported/地块素材.png-3f18a0c49bae8fa2476877844c684496.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0fvr"]
+atlas = SubResource("CompressedTexture2D_q2yf8")
+region = Rect2(2, 38, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3rqv"]
+atlas = SubResource("CompressedTexture2D_q2yf8")
+region = Rect2(20, 38, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v424k"]
+atlas = SubResource("CompressedTexture2D_q2yf8")
+region = Rect2(38, 38, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_q1i33"]
+load_path = "res://.godot/imported/地块素材.png-3f18a0c49bae8fa2476877844c684496.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkwp2"]
+atlas = SubResource("CompressedTexture2D_q1i33")
+region = Rect2(38, 56, 16, 16)
+
+[node name="SquareCell" type="Node2D" unique_id=1713831260]
+script = ExtResource("1_hh82x")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=968487423]
+texture = SubResource("AtlasTexture_q2yf8")
+
+[node name="NumberLayer" type="Node2D" parent="Background" unique_id=154845982]
+
+[node name="1" type="Sprite2D" parent="Background/NumberLayer" unique_id=1721994024]
+texture = SubResource("AtlasTexture_rvu38")
+
+[node name="2" type="Sprite2D" parent="Background/NumberLayer" unique_id=1739615528]
+texture = SubResource("AtlasTexture_814gp")
+
+[node name="3" type="Sprite2D" parent="Background/NumberLayer" unique_id=859051417]
+texture = SubResource("AtlasTexture_dj35l")
+
+[node name="4" type="Sprite2D" parent="Background/NumberLayer" unique_id=1511354774]
+texture = SubResource("AtlasTexture_6xpaw")
+
+[node name="5" type="Sprite2D" parent="Background/NumberLayer" unique_id=214973057]
+texture = SubResource("AtlasTexture_hdcij")
+
+[node name="6" type="Sprite2D" parent="Background/NumberLayer" unique_id=2081606643]
+texture = SubResource("AtlasTexture_pcbdh")
+
+[node name="7" type="Sprite2D" parent="Background/NumberLayer" unique_id=1487716489]
+texture = SubResource("AtlasTexture_sf11f")
+
+[node name="8" type="Sprite2D" parent="Background/NumberLayer" unique_id=459378535]
+texture = SubResource("AtlasTexture_3r0lh")
+
+[node name="9" type="Sprite2D" parent="Background/NumberLayer" unique_id=1157566914]
+texture = SubResource("AtlasTexture_gx6t5")
+
+[node name="0" type="Sprite2D" parent="Background/NumberLayer" unique_id=144424938]
+texture = SubResource("AtlasTexture_q1i33")
+
+[node name="Empty" type="Sprite2D" parent="Background/NumberLayer/0" unique_id=387579380]
+visible = false
+texture = SubResource("AtlasTexture_nhxy6")
+
+[node name="NumLabel" type="Label" parent="Background/NumberLayer" unique_id=1652375210]
+offset_left = -8.0
+offset_top = -7.0
+offset_right = 7.0
+offset_bottom = 8.0
+text = "0"
+label_settings = SubResource("LabelSettings_q1i33")
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Fire" type="Sprite2D" parent="Background" unique_id=1564015102]
+visible = false
+texture = SubResource("AtlasTexture_y0mpo")
+
+[node name="Firebroke" type="Sprite2D" parent="Background/Fire" unique_id=1372177457]
+visible = false
+texture = SubResource("AtlasTexture_d3hm6")
+
+[node name="Secmask" type="Sprite2D" parent="." unique_id=264657489]
+texture = SubResource("AtlasTexture_g0fvr")
+
+[node name="Mask" type="TouchScreenButton" parent="." unique_id=1615875531]
+position = Vector2(-8, -8)
+texture_normal = SubResource("AtlasTexture_g0fvr")
+texture_pressed = SubResource("AtlasTexture_f3rqv")
+shape_visible = false
+
+[node name="Flag" type="Sprite2D" parent="Mask" unique_id=935116903]
+visible = false
+position = Vector2(8, 8)
+texture = SubResource("AtlasTexture_v424k")
+
+[node name="FlagError" type="Sprite2D" parent="Mask/Flag" unique_id=821816333]
+visible = false
+texture = SubResource("AtlasTexture_wkwp2")
+
+[node name="PressTimer" type="Timer" parent="." unique_id=1507157959]
+wait_time = 0.3
+one_shot = true
+
+[node name="Outline" type="Sprite2D" parent="." unique_id=428534539]
+self_modulate = Color(18.892157, 18.892157, 18.892157, 0)
+z_index = 1
+texture = ExtResource("4_nhxy6")
+
+[connection signal="pressed" from="Mask" to="." method="_on_mask_pressed"]
+[connection signal="released" from="Mask" to="." method="_on_mask_released"]
+[connection signal="timeout" from="PressTimer" to="." method="_on_press_timer_timeout"]
